@@ -1,0 +1,1 @@
+Aim: To add two complex numbers using the concept of structures in C.

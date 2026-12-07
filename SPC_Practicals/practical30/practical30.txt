@@ -1,0 +1,1 @@
+Aim: To write a menu-driven program that uses the string functions strlen, strcat, strcpy and strcmp, and reverses a string.

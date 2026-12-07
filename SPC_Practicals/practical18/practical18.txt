@@ -1,0 +1,1 @@
+Aim: To print the first 10 Fibonacci numbers, find the sum of even numbers up to N, and use break, continue and goto in a loop.

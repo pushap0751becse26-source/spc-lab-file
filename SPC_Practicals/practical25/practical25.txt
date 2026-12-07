@@ -1,0 +1,1 @@
+Aim: To find the transpose of a matrix using arrays.

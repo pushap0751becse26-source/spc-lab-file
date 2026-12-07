@@ -1,0 +1,1 @@
+Aim: To print the star patterns (a) and (b) using nested loops.

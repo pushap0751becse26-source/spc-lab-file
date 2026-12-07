@@ -1,0 +1,1 @@
+Aim: To calculate the grade of a student from marks using an if-else ladder and display the grade remark using switch-case.

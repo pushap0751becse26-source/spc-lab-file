@@ -1,0 +1,1 @@
+Aim: To find the maximum of three numbers using the ternary operator and to perform type casting between int, float and char.

@@ -1,0 +1,1 @@
+Aim: To understand data types and type modifiers, print their sizes using sizeof() and perform sample arithmetic operations.

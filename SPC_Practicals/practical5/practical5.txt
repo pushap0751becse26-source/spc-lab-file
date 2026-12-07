@@ -1,0 +1,1 @@
+Aim: To declare variables of different types (int, float, char) and constants, assign values, print them and understand naming conventions and scope.

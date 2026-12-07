@@ -1,0 +1,1 @@
+Aim: To display prime numbers between two given intervals using a user-defined function.

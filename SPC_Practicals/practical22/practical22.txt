@@ -1,0 +1,1 @@
+Aim: To store marks of students in an array, find the total, average, highest and lowest marks, and add two 2D matrices.

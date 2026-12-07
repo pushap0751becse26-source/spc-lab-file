@@ -1,0 +1,1 @@
+Aim: To print the multiplication table in the given pattern using nested loops.

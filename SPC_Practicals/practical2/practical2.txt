@@ -1,0 +1,1 @@
+Aim: To write a simple C program that prints messages, use comments and understand the basic syntax and the main() function. Compile and run the program.

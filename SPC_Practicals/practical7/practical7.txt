@@ -1,0 +1,1 @@
+Aim: To perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations and display the results clearly.
